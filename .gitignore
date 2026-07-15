@@ -1,0 +1,25 @@
+node_modules
+.next
+out
+build
+*.log
+.DS_Store
+.env.local
+.env.*.local
+.vercel
+.idea
+*.swp
+
+# Local setup guides (not needed in repo)
+# Keep: README.md, AI_USAGE_NOTE.md, SHOPIFY_INTEGRATION.md
+00_START_HERE.md
+FINAL_STEPS.md
+COMPLETE_SETUP_GUIDE.md
+DEPLOYMENT_SETUP.md
+GIT_SETUP.md
+LOOM_RECORDING_GUIDE.md
+SUBMISSION_CHECKLIST.md
+PROJECT_SUMMARY.md
+DOCUMENTATION_INDEX.md
+AUTOMATED_COMMANDS.md
+QUICK_REFERENCE.txt
