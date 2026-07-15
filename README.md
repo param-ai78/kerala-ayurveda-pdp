@@ -7,6 +7,9 @@ A minimal, focused Shopify product detail page enhancement featuring an AI-power
 - **Live App**: https://kerala-ayurveda-pdp.vercel.app
 - **GitHub Repo**: https://github.com/param-ai78/kerala-ayurveda-pdp
 - **Loom Walkthrough**: https://www.loom.com/share/c8e585e13ce240c5b05bfada5da21f83
+- **Shopify Store** (Live): https://kerala-ayurveda-test.myshopify.com
+  - Product: Ashwagandha Extract
+  - Quiz: "Find Your Perfect Dose" - Live and working ✅
 
 ## Overview
 
@@ -25,6 +28,27 @@ This solution demonstrates:
 - **Testing**: Jest + React Testing Library
 - **Deployment**: Vercel (free tier)
 - **Shopify Integration**: Custom App (iframe-based)
+
+## 🛍️ Shopify Deployment Status
+
+✅ **Currently Live on Shopify!**
+
+- **Store URL**: https://kerala-ayurveda-test.myshopify.com
+- **Product**: Ashwagandha Extract
+- **Quiz Feature**: "Find Your Perfect Dose" - Fully functional
+- **Integration Method**: Custom Liquid block with embedded Vercel app
+- **Status**: Production-ready, tested and verified working
+
+### How It Works
+
+1. Quiz runs on **Vercel** (this Next.js app)
+2. Embedded in Shopify store via **Custom Liquid block**
+3. Customers can:
+   - View product information
+   - Take the wellness quiz (2 questions)
+   - Get personalized recommendations
+   - See recommended form, dosage, routine, and benefits
+4. Merchant can manage via Shopify **Theme Editor**
 
 ## Setup & Local Development
 
@@ -290,17 +314,20 @@ Tests cover:
 - Project setup: 15 min
 - Components + API: 45 min
 - Tests: 20 min
+- Animations & Polish: 20 min
+- Shopify Integration: 30 min
 - Documentation: 30 min
-- **Total: ~2 hours**
+- Deployment (Vercel + GitHub): 15 min
+- **Total: ~3 hours** (with AI assistance for architecture, testing, and documentation)
 
 ## Tradeoffs Made
 
-| Decision | Tradeoff |
+| Decision | Rationale |
 |----------|----------|
-| No animations | Faster delivery, simpler code. Can add Framer Motion later. |
-| Mocked product data | Easier setup, no Shopify credentials needed. Real data needs GraphQL. |
-| React hooks only | No Redux complexity for 2-step form. Fine for MVP. |
-| Minimal styling | Functional > polished. Tailwind gives professional look without effort. |
+| Mocked product data | Easier setup for demo. Real data integrates via Shopify GraphQL queries. |
+| React hooks only | Sufficient for quiz state. No Redux complexity needed for 2-question form. |
+| No merchant admin UI | Merchants configure via Shopify Theme Editor (built-in). Custom admin UI is future enhancement. |
+| Custom Liquid integration | Simple iframe embed is fast to deploy. Native Theme App Extension is alternative. |
 
 ## Content & Claims
 
@@ -342,36 +369,17 @@ All claims based on traditional use, not invented clinical evidence.
 Include error handling for invalid inputs."
 ```
 
-## Next Steps
+## Future Enhancements
 
-1. **Set up GitHub**
-   ```bash
-   git remote add origin <your-repo>
-   git add .
-   git commit -m "Initial commit: minimal Kerala Ayurveda PDP"
-   git push -u origin main
-   ```
-
-2. **Deploy to Vercel**
-   ```bash
-   vercel
-   ```
-
-3. **Register Shopify Custom App**
-   - Follow "Option 1: Custom App" above
-   - Test on development store
-
-4. **Extend features**
-   - Add more quiz questions
-   - Integrate real Shopify product data
-   - Build merchant configuration UI
-
-## Repository
-
-- **GitHub**: [your-repo-url]
-- **Live Demo**: [vercel-deployment-url]
-- **Shopify Dev Store**: [store-url].myshopify.com
+1. **Dynamic product integration** - Load real Shopify product data via GraphQL
+2. **More quiz questions** - Expand from 2 to 5-7 questions for deeper personalization
+3. **Analytics tracking** - Log quiz responses and recommendations in Shopify Analytics
+4. **Merchant dashboard** - Custom admin UI for managing quiz content
+5. **A/B testing** - Test different quiz flows to optimize conversion rates
+6. **Database persistence** - Store quiz results for customer profiles
 
 ---
 
-**Questions?** Check the code comments or review the test file for usage examples.
+**See Also:**
+- [SHOPIFY_INTEGRATION.md](./SHOPIFY_INTEGRATION.md) - Detailed Shopify deployment options
+- [AI_USAGE_NOTE.md](./AI_USAGE_NOTE.md) - How AI was used in development
