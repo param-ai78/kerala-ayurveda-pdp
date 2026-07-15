@@ -20,7 +20,7 @@ const PRODUCT = {
   price: 29.99,
   rating: 4.8,
   reviews: 324,
-  image: 'https://images.unsplash.com/photo-1585857612519-4e9aa6875baf?w=500&h=600&fit=crop',
+  image: 'https://images.pexels.com/photos/3683076/pexels-photo-3683076.jpeg?auto=compress&cs=tinysrgb&w=600',
   description:
     'Premium Ashwagandha extract with standardized Withanolides. Used in Ayurvedic wellness traditions for centuries.',
   benefits: [
@@ -97,15 +97,28 @@ export default function Home() {
           transition={{ duration: 0.5 }}
           className="grid md:grid-cols-2 gap-8 mb-12"
         >
-          <div className="flex items-center justify-center">
+          <div className="flex items-center justify-center bg-ayurveda-cream rounded-lg p-8">
             <img
               src={PRODUCT.image}
               alt={PRODUCT.name}
-              className="rounded-lg shadow-lg w-full max-w-sm h-auto"
-              loading="lazy"
+              className="rounded-lg shadow-lg w-full max-w-sm h-auto max-h-96"
+              loading="eager"
               decoding="async"
               onError={(e) => {
-                e.currentTarget.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="500" height="600"%3E%3Crect fill="%23f0f0f0" width="500" height="600"/%3E%3Ctext x="50%" y="50%" text-anchor="middle" dy=".3em" fill="%23999" font-size="24" font-family="Arial"%3EProduct Image%3C/text%3E%3C/svg%3E'
+                e.currentTarget.style.display = 'none'
+                const parent = e.currentTarget.parentElement
+                if (parent) {
+                  const fallback = document.createElement('div')
+                  fallback.className = 'w-full max-w-sm h-96 rounded-lg bg-gradient-to-br from-ayurveda-green to-green-600 flex items-center justify-center text-white text-center p-4'
+                  fallback.innerHTML = `
+                    <div>
+                      <div class="text-6xl mb-4">🌿</div>
+                      <h3 class="text-xl font-bold mb-2">Ashwagandha Extract</h3>
+                      <p class="text-sm opacity-90">Premium Ayurvedic Wellness Product</p>
+                    </div>
+                  `
+                  parent.appendChild(fallback)
+                }
               }}
             />
           </div>
