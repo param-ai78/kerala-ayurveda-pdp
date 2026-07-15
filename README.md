@@ -2,6 +2,12 @@
 
 A minimal, focused Shopify product detail page enhancement featuring an AI-powered recommendation quiz for Ashwagandha products.
 
+## 🚀 Live Demo & Repository
+
+- **Live App**: https://kerala-ayurveda-pdp.vercel.app
+- **GitHub Repo**: https://github.com/param-ai78/kerala-ayurveda-pdp
+- **Loom Walkthrough**: https://www.loom.com/share/c8e585e13ce240c5b05bfada5da21f83
+
 ## Overview
 
 This solution demonstrates:
